@@ -1,0 +1,150 @@
+.card-title{text-align: center; font-size: 30px;}
+.card-text{text-align: center;}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0c0c0c;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #00ff66;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #00ff66;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Banner */
+.banner {
+  background: linear-gradient(135deg, #00ad45, #abff2e);
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+}
+
+.banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 1.2rem;
+}
+
+/* Tips Section */
+.tips-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  padding: 40px;
+  background-color: #101010;
+}
+
+.tip-card {
+  background-color: #1a1a1a;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  box-shadow: 0 0 15px rgba(0, 255, 100, 0.2);
+}
+
+.tip-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(0, 255, 100, 0.4);
+}
+
+.tip-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.tip-card h2 {
+  color: #00ff66;
+  font-size: 1.3rem;
+  margin: 15px;
+}
+
+.tip-card p {
+  color: white;
+  font-size: 0.95rem;
+  margin: 0 15px 20px;
+  line-height: 1.5;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: black;
+  color: white;
+  padding: 20px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  border-top: 2px solid #00ff66;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: black;
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    text-align: center;
+    padding: 15px 0;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+    color: white;
+  }
+ .tip-card{
+  width: 87%;
+ }
+}

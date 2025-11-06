@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forza Gym</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-analytics.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-auth.js"></script>
+
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg" style="background-color: rgb(8, 95, 0);">
+    <div class="container-fluid">
+      <a class="navbar-brand text-white fs-4 fw-bold" href="#">Gym Web</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active text-white" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link " href="#">Features</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="Shop.html">Shoping</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="tip.html">Health</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== 1st Slider ===== -->
+  <div id="carouselExampleFade" class="carousel slide carousel-fade" style="height: 600px;">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://media.istockphoto.com/id/2007032658/photo/young-asian-man-running-on-treadmill-fitness-gym-exercise.webp?a=1&b=1&s=612x612&w=0&k=20&c=Lb97L27vHuGmYIskgt0DDkng1S6KqhaFmeSvSKqtxwU=" class="d-block w-100" alt="gym web IMAGE" class="d-block w-100" alt="..." style="height: 600px; object-fit: cover;">
+      </div>
+      <div class="carousel-item">
+        <img src="https://plus.unsplash.com/premium_photo-1664908498587-498d9156c181?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Z3ltJTIwbWVufGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500ss" style="height: 600px; object-fit: cover;">
+      </div>
+      <div class="carousel-item">
+        <img src="body builder.webp" class="d-block w-100" alt="..." style="height: 600px; object-fit: cover;">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- ===== Pricing Section ===== -->
+  <section class="pricing-section">
+    <div class="container text-center">
+      <h1 class="section-title">Our Membership Plans</h1>
+      <p class="section-subtitle">Choose a plan that fits your fitness goals</p>
+      <div class="pricing-wrapper">
+        <div class="price-card basic">
+          <h3>Basic Plan</h3>
+          <h2>$89<span>/month</span></h2>
+          <ul>
+            <li>Access to all gym equipment</li>
+            <li>Locker room access</li>
+            <li>1 Free training session</li>
+            <li>Your gym Time (4PM - 8PM)</li>
+          </ul>
+          <a href="https://wa.me/923122236233?text=Hi%20I%20am%20interested%20in%20your%20Gym%20plans"><button class="btn-join">Join Now</button></a>
+        </div>
+
+        <div class="price-card normal">
+          <h3>Normal Plan</h3>
+          <h2>$149<span>/month</span></h2>
+          <ul>
+            <li>All Basic features included</li>
+            <li>Free personal trainer (2x/week)</li>
+            <li>Sauna & Steam Room Access</li>
+            <li>3 Free Training Sessions</li>
+          </ul>
+          <button class="btn-join">Join Now</button>
+        </div>
+
+        <div class="price-card pro">
+          <h3>Pro Plan</h3>
+          <h2>$219<span>/month</span></h2>
+          <ul>
+            <li>Customized Diet Plan</li>
+            <li>1-on-1 Fitness Coaching</li>
+            <li>Access to VIP Lounge</li>
+            <li>Free Gym Merchandise</li>
+            <li>5 Free Trainning Session</li>
+            <li>24/7 Access</li>
+            <li>Unlimited Personal Training</li>
+          </ul>
+          <button class="btn-join">Join Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About Section ===== -->
+<section class="about" style="background: linear-gradient(to right ,
+  rgb(100, 0, 100), rgb(255, 179, 192));">
+  <div class="about-container" style=" border: 3px solid rgb(0, 0, 0);">
+      <h1 style="font-size: 40px; "><span>Forza Gym</span></h1><br>
+    <p style="font-size: 21px;">
+Forza Gym in Nazimabad, Karachi, is a modern fitness center built to promote strength, focus, and discipline in a respectful and modest environment.
+We provide advanced training equipment, qualified trainers, and personalized fitness programs designed specially for men.
+Our aim is to help every member build confidence, endurance, and power through consistency and self-control.
+From cardio and strength training to guided stretching and endurance sessions — we cover all fitness needs under one roof.
+Stay strong.
+    </p>
+  </div>
+</section>
+
+  <!-- ===== Schedule Section ===== -->
+  <main class="schedule-section" style="background-color: #e0e0e0;">
+    <section class="schedule">
+      <h2>Weekly Gym Schedule</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>9 AM - 11 AM</th>
+            <th>11 AM - 12 PM</th>
+            <th>12 PM - 3 PM</th>
+            <th>3:30 PM - 8 PM</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday</td><td>Functional Fitness</td><td>Push-Up</td><td>Yoga Basics</td><td>CrossFit</td></tr>
+          <tr><td>Tuesday</td><td>Full Body Workout</td><td>Core Workout</td><td>Mobility & Stretch</td><td>Powerlifting</td></tr>
+          <tr><td>Wednesday</td><td>Push-Up</td><td>Functional Training</td><td>Full Body Workout</td><td>Leg Day</td></tr>
+          <tr><td>Thursday</td><td>Upper Body</td><td>Cardio Mix</td><td>Yoga Flow</td><td>Endurance</td></tr>
+          <tr><td>Friday</td><td>CrossFit</td><td>Body Toning</td><td>Namaz Break</td><td>Strength Training</td></tr>
+          <tr><td>Saturday</td><td>Cardio Burn</td><td>Full Body Workout</td><td>Yoga</td><td>Functional Fitness</td></tr>
+          <tr class="off-day"><td>Sunday</td><td colspan="4">OFF DAY</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+   
+  <!-- Contact Section -->
+ <section id="contact" class="py-5" 
+  style="background: linear-gradient(135deg, #6a11cb, #2575fc); color: white;">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold" style="font-size: 50px;">Contact Us</h2>
+      <p>We’d love to hear from you! Please fill out the form below.</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+        <form class="p-4 rounded" style="background-color: rgba(0,0,0,0.3);">
+          
+          <div class="mb-3">
+            <label for="name" class="form-label fw-semibold">Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+          </div>
+          <div class="mb-3">
+            <label for="address" class="form-label fw-semibold">Address</label>
+            <input type="text" class="form-control" id="address" placeholder="Enter your address" required>
+          </div>
+          <div class="mb-3">
+            <label for="city" class="form-label fw-semibold">City</label>
+            <input type="text" class="form-control" id="city" placeholder="Enter your city" required>
+          </div>
+
+          <!-- Phone -->
+          <div class="mb-3">
+            <label for="phone" class="form-label fw-semibold">Phone Number</label>
+            <input type="tel" class="form-control" id="phone" placeholder="03XX-XXXXXXX" required>
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="text-center">
+            <button type="submit" class="btn btn-light fw-bold px-4">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h2 style="font-size: 30px;">Forza Gym</h2><br />
+        <p>Building strength, focus, and confidence through discipline and dedication.</p>
+      </div>
+      <div class="footer-links">
+        <h3 style="font-size: 30px;">Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Classes</a></li>
+          <li><a href="#">Trainers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h2 style="font-size: 30px;">Contact Us</h2>
+        <br>
+        <p><strong>Location:</strong> Nazimabad, Karachi</p>
+        <p><strong>Phone:</strong> +92 300 1234567</p>
+        <p><strong>Email:</strong> info@forzagym.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Forza Gym. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
